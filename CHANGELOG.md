@@ -1,5 +1,22 @@
 # Changelog
 
+## [1.0.0](https://github.com/diplodoc-platform/page-constructor-extension/compare/v0.13.17...v1.0.0) (2026-12-01)
+
+
+### ⚠ BREAKING CHANGES
+
+* support Transform 5 and UIKit 8 Page Constructor
+
+### Features
+
+* support Transform 5 and UIKit 8 Page Constructor ([d6185f1](https://github.com/diplodoc-platform/page-constructor-extension/commit/d6185f1a0de9b7e48afc6a6b519c5c3526d97c55))
+
+
+### Bug Fixes
+
+* preserve host mobile styling when rendering Page Constructor ([13b340a](https://github.com/diplodoc-platform/page-constructor-extension/commit/13b340af0c4e9b425dfbcf07a6ac2cd60758fdba))
+* use React 18 with Page Constructor 9 ([7fa11b2](https://github.com/diplodoc-platform/page-constructor-extension/commit/7fa11b2ec16ca0546b27c70756fd3de018705f01))
+
 ## [0.13.17](https://github.com/diplodoc-platform/page-constructor-extension/compare/v0.13.16...v0.13.17) (2026-10-28)
 
 
