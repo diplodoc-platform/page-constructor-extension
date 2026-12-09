@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.0](https://github.com/diplodoc-platform/page-constructor-extension/compare/v1.0.0...v1.1.0) (2026-12-09)
+
+
+### Features
+
+* support React 19 ([#130](https://github.com/diplodoc-platform/page-constructor-extension/issues/130)) ([9c2f060](https://github.com/diplodoc-platform/page-constructor-extension/commit/9c2f06014d5a230a08cb15a0e512fd2bb07588cf))
+
 ## [1.0.0](https://github.com/diplodoc-platform/page-constructor-extension/compare/v0.13.17...v1.0.0) (2026-12-01)
 
 
